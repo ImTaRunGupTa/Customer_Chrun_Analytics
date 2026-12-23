@@ -84,7 +84,7 @@ It combines exploratory analysis in Python, a **Random Forest** model that predi
 # 📸 Dashboard Screenshots
  
 <p align="center">
-<img src="Churn_Analytics_Dashboard.png" width="95%">
+<img src="https://github.com/ImTaRunGupTa/Customer_Chrun_Analytics/blob/main/Churn%20Analytics%20Dashboard.png" width="95%">
 </p>
  
 ---
